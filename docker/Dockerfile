@@ -14,7 +14,6 @@ RUN apt-get update && apt-get install -y \
     lsb-release \
     ca-certificates \
     apt-transport-https \
-    software-properties-common \
     gnupg2 \
     && rm -rf /var/lib/apt/lists/*
 
